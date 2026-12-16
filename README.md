@@ -43,7 +43,7 @@ apply in every country; the list price is the brand's French price. The site als
 - Source et mise à jour / Source and updates : [mywatchprices.com/presse/](https://mywatchprices.com/presse/)
 - Méthode / Methodology : [mywatchprices.com/notre-methode/](https://mywatchprices.com/notre-methode/)
 - Citation : MyWatchPrices (2026). Montres abordables : caractéristiques, prix publics et prix réels.
-  https://mywatchprices.com/presse/ [ajouter le DOI Zenodo une fois publié]
+  https://mywatchprices.com/presse/ DOI 10.5281/zenodo.25306754
 
 ## Fichiers / Files
 
